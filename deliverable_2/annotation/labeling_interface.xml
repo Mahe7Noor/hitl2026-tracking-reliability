@@ -1,0 +1,5 @@
+cd ~/Downloads/hitl2026-tracking-reliability
+
+mkdir -p deliverable_2/annotation
+
+pbpaste > deliverable_2/annotation/labeling_interface.xml

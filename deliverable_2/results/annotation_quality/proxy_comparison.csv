@@ -1,0 +1,13 @@
+field,worker,eligible,decided,coverage,proxy_agreement,positive_reference,negative_reference,sensitivity,specificity
+false_positive,user_1,20,20,1.0,0.9,20,0,0.9,
+false_positive,user_3,20,17,0.85,0.7058823529411765,17,0,0.7058823529411765,
+false_positive,user_6,20,20,1.0,0.8,20,0,0.8,
+false_positive,majority,20,20,1.0,0.8,20,0,0.8,
+false_negative,user_1,20,20,1.0,0.75,20,0,0.75,
+false_negative,user_3,20,18,0.9,0.5,18,0,0.5,
+false_negative,user_6,20,19,0.95,0.6842105263157895,19,0,0.6842105263157895,
+false_negative,majority,20,19,0.95,0.6842105263157895,19,0,0.6842105263157895,
+identity_switch,user_1,20,18,0.9,0.6111111111111112,11,7,0.45454545454545453,0.8571428571428571
+identity_switch,user_3,20,18,0.9,0.5555555555555556,10,8,0.5,0.625
+identity_switch,user_6,20,20,1.0,0.4,12,8,0.4166666666666667,0.375
+identity_switch,majority,20,19,0.95,0.47368421052631576,11,8,0.36363636363636365,0.625

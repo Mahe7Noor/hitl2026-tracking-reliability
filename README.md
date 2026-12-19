@@ -92,3 +92,52 @@ Open both notebooks in JupyterLab, select the project Python kernel, run all cel
 Results come from **one video scene** with a temporal train/test split. Labels depend on the IoU threshold and matching quality; AP is not tracking identity accuracy. The simulated oracle is not a real human study. Future work may introduce human box corrections (e.g. through CVAT), retrain the reliability classifier, and assess whether corrected annotations can improve YOLO and downstream ByteTrack performance. Those improvements have **not yet been demonstrated**.
 
 
+
+
+
+
+## Deliverable 2 — Human Annotation and Quality Evaluation
+
+The Deliverable 1 detection reliability study was extended to clip-level assessment of both detection and tracking errors. The same frozen HABBOF YOLO-OBB detector fine-tuned on WEPDTOF and ByteTrack were used and evaluated against actual WEPDTOF boxes and person IDs across Repair Store, Exhibition, Jewelry Store, Jewelry Store 2 and Tech Store.
+
+### Deliverables
+
+- [Annotation specification](deliverable_2/annotation/annotation_specification.md)
+- [Label Studio project](https://punch-thee-abdomen.ngrok-free.dev/projects/1/)
+- [Label Studio interface configuration](deliverable_2/annotation/labeling_interface.xml)
+- [Pilot analysis](deliverable_2/notebooks/01_pilot_analysis.ipynb)
+- [Annotation quality evaluation](deliverable_2/notebooks/02_annotation_quality.ipynb)
+- [Pseudonymized annotation sample (JSON)](deliverable_2/annotation/exports/final_annotations.json)
+- [Anonymized human judgments](deliverable_2/results/annotation_quality/human_judgments.csv)
+- [Pairwise agreement](deliverable_2/results/annotation_quality/pairwise_agreement.csv)
+- [Majority votes](deliverable_2/results/annotation_quality/majority_votes.csv)
+- [Reference-proxy comparison](deliverable_2/results/annotation_quality/proxy_comparison.csv)
+- [Baseline tracking evaluation (ROI-aware)](deliverable_2/results_roi/baseline_metrics.csv)
+
+The Label Studio link is hosted temporarily through ngrok; access depends on the local server remaining online. The exported data, exact XML configuration and executed notebooks provide a persistent record. Raw exports containing personal details are not public.
+
+### Results
+
+A total of 60 unique judgments were collected from three annotators across 20 clips (100% of the planned judgments, three per clip). Six duplicate worker/clip submissions were resolved by retaining the latest response. There were no missing fields or invalid/very short durations; one reliable assessment with reported errors was flagged for review.
+
+Mean pairwise agreement including uncertainty was 80.0% for false positives (mean Cohen's kappa 0.500), 65.0% for false negatives (0.339), 56.7% for localization (0.026), 53.3% for identity switches (0.160), and 53.3% for fragmentation (0.251). Overall reliability agreement was 61.7% (0.225). Majority votes agreed with evaluator-derived proxies on 80.0% of 20 decisive FP judgments, 68.4% of 19 FN judgments, and 47.4% of 19 candidate identity-switch judgments. Majority voting did not consistently exceed the best individual annotator in unpaired proxy comparisons.
+
+Ambiguous cases were retained rather than forcing consensus. All selected clips contained evaluator-defined FP and FN events, limiting assessment of specificity. The project author conducted the self-pilot and participated in final annotation, which may introduce familiarity bias. The error-enriched sample limited generalization; proxy agreement was not treated as true visual-label accuracy, and no improvement in HOTA, MOTA or IDF1 was demonstrated.
+
+### Reproduce the analysis
+
+From the repository root, enter the `deliverable_2` directory and run the notebooks using Python 3.11 with Jupyter, pandas, numpy and scikit-learn:
+
+```bash
+cd deliverable_2
+python3.11 -m venv .venv_analysis
+source .venv_analysis/bin/activate
+python -m pip install jupyter pandas numpy scikit-learn matplotlib
+jupyter notebook
+```
+
+The quality notebook expects the full Label Studio-format annotation JSON at `annotation/exports/final_annotations.json` and the clip metadata at `clips/clip_selection.csv`. Use a pseudonymized copy of the JSON for public reproduction, retaining clip IDs, annotator IDs and categorical choices. The raw original remains private. Run the pilot and quality notebooks and save their outputs.
+
+### Future work
+
+The optional hybrid routing experiment was deferred. Future work will investigate prediction-only confidence features and targeted review using an independent validation set. Direct correction of bounding boxes and identities, retraining and re-evaluation of tracking metrics remain future work.
