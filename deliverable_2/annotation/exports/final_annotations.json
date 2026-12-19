@@ -1,0 +1,5224 @@
+[
+  {
+    "data": {
+      "clip_id": "clip_001"
+    },
+    "annotations": [
+      {
+        "completed_by": 1,
+        "lead_time": 53.744,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Unreliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 3,
+        "lead_time": 981.9870000000001,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Medium"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 25.059,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_002"
+    },
+    "annotations": [
+      {
+        "completed_by": 1,
+        "lead_time": 387.83899999999994,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Medium"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 56.489,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Unreliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 95.199,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 3,
+        "lead_time": 41.97,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_003"
+    },
+    "annotations": [
+      {
+        "completed_by": 1,
+        "lead_time": 237.638,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Low"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 25.118,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 37.224,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 3,
+        "lead_time": 66.827,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_004"
+    },
+    "annotations": [
+      {
+        "completed_by": 1,
+        "lead_time": 74.264,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 3,
+        "lead_time": 121.102,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 60.413,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_005"
+    },
+    "annotations": [
+      {
+        "completed_by": 1,
+        "lead_time": 139.12199999999999,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Unreliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Medium"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 34.432,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Unreliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 70.984,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Low"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 3,
+        "lead_time": 74.325,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Unreliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_006"
+    },
+    "annotations": [
+      {
+        "completed_by": 1,
+        "lead_time": 135.961,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Unreliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Medium"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 86.02,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Unreliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 40.85,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Unreliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 3,
+        "lead_time": 47.5,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Unreliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_007"
+    },
+    "annotations": [
+      {
+        "completed_by": 1,
+        "lead_time": 135.761,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 67.87,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 43.613,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 3,
+        "lead_time": 37.735,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_008"
+    },
+    "annotations": [
+      {
+        "completed_by": 3,
+        "lead_time": 211.369,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 80.001,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 60.166,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_009"
+    },
+    "annotations": [
+      {
+        "completed_by": 3,
+        "lead_time": 130.072,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Low"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 120.974,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 62.688,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_011"
+    },
+    "annotations": [
+      {
+        "completed_by": 3,
+        "lead_time": 126.74900000000001,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Medium"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 49.049,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 60.569,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_013"
+    },
+    "annotations": [
+      {
+        "completed_by": 3,
+        "lead_time": 103.119,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Medium"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 3,
+        "lead_time": 85.716,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 60.116,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 48.837,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_015"
+    },
+    "annotations": [
+      {
+        "completed_by": 3,
+        "lead_time": 86.88600000000001,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 68.151,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 31.161,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Unreliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_016"
+    },
+    "annotations": [
+      {
+        "completed_by": 3,
+        "lead_time": 65.527,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 106.018,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 96.972,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_017"
+    },
+    "annotations": [
+      {
+        "completed_by": 3,
+        "lead_time": 66.253,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 133.163,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 33.114,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_020"
+    },
+    "annotations": [
+      {
+        "completed_by": 3,
+        "lead_time": 118.988,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 198.771,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 43.087,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_022"
+    },
+    "annotations": [
+      {
+        "completed_by": 3,
+        "lead_time": 95.804,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 104.722,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Unreliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          },
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 35.882,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_023"
+    },
+    "annotations": [
+      {
+        "completed_by": 3,
+        "lead_time": 82.592,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Medium"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 92.163,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 41.978,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_025"
+    },
+    "annotations": [
+      {
+        "completed_by": 3,
+        "lead_time": 93.356,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Low"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 73.152,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 37.673,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_027"
+    },
+    "annotations": [
+      {
+        "completed_by": 3,
+        "lead_time": 106.93,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Medium"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 71.946,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Unreliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 59.768,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "clip_id": "clip_028"
+    },
+    "annotations": [
+      {
+        "completed_by": 3,
+        "lead_time": 73.843,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Partially reliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Medium"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 1,
+        "lead_time": 44.103,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "No"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Unreliable"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "completed_by": 6,
+        "lead_time": 60.39,
+        "was_cancelled": false,
+        "result": [
+          {
+            "from_name": "false_positive",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "false_negative",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "localization_error",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "identity_switch",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Yes"
+              ]
+            }
+          },
+          {
+            "from_name": "fragmentation",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "reliability",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Uncertain"
+              ]
+            }
+          },
+          {
+            "from_name": "confidence",
+            "to_name": "predicted",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "High"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

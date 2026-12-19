@@ -1,5 +1,319 @@
-cd ~/Downloads/hitl2026-tracking-reliability
+<View>
 
-mkdir -p deliverable_2/annotation
+  <Header value="Person Tracking Reliability Assessment" size="1"/>
 
-pbpaste > deliverable_2/annotation/labeling_interface.xml
+  <View style="border:1px solid #888888; padding:15px; border-radius:8px;">
+
+    <Header value="Annotation Instructions" size="2"/>
+
+    <Text name="instruction_1"
+          value="Your task is to evaluate how accurately people are detected and tracked in the video below."/>
+
+    <Text name="instruction_2"
+          value="1. Watch the entire video before answering the questions."/>
+
+    <Text name="instruction_3"
+          value="2. Pause, replay, or inspect individual frames whenever necessary."/>
+
+    <Text name="instruction_4"
+          value="3. Each bounding box represents a predicted person detection. The number associated with the box represents its tracking ID."/>
+
+    <Text name="instruction_5"
+          value="4. Check whether people are correctly detected and whether their tracking IDs remain consistent throughout the video."/>
+
+    <Text name="instruction_6"
+          value="5. Evaluate only people and predicted boxes whose estimated centers are inside the valid Region of Interest (ROI)."/>
+
+    <Text name="instruction_7"
+          value="6. Select Uncertain whenever you cannot confidently determine whether an error occurred. Do not guess."/>
+
+    <Text name="instruction_8"
+          value="7. You are only required to assess the predictions. You do not need to draw or correct bounding boxes."/>
+
+    <Text name="instruction_9"
+          value="8. More than one type of error may occur in the same video."/>
+
+  </View>
+
+
+  <!-- PREDICTED VIDEO -->
+
+  <Header value="Predicted Tracking Results" size="2"/>
+
+  <View style="width:100%;">
+
+    <Video name="predicted"
+           value="$predicted"
+           frameRate="10"
+           height="750"
+           defaultPlaybackSpeed="0.5"
+           minPlaybackSpeed="0.25"/>
+
+  </View>
+
+
+<Header value="Region of Interest (ROI)" size="2"/>
+
+<Header value="The yellow boundary displayed in the video defines the valid evaluation region."/>
+
+<Header value="Evaluate only people and predicted boxes whose centers are inside the yellow boundary."/>
+
+<Header value="Ignore people outside this boundary. Select Uncertain if the location is ambiguous."/>
+
+
+  <!-- DETECTION QUALITY -->
+
+  <Header value="Section A: Detection Quality Assessment" size="2"/>
+
+
+  <!-- QUESTION 1: FALSE POSITIVE -->
+
+  <View style="border:1px solid #cccccc; padding:15px; margin-bottom:15px; border-radius:8px;">
+
+    <Header value="1. Do you observe unnecessary or duplicate bounding boxes?"/>
+
+    <Text name="fp_definition"
+          value="A false positive occurs when a bounding box incorrectly identifies something as a person."/>
+
+    <Text name="fp_example"
+          value="Example: A box appears around a chair, an object, an empty area, or multiple boxes incorrectly surround the same person."/>
+
+    <Choices name="false_positive"
+             toName="predicted"
+             choice="single-radio"
+             required="true">
+
+      <Choice value="Yes"/>
+      <Choice value="No"/>
+      <Choice value="Uncertain"/>
+
+    </Choices>
+
+  </View>
+
+
+  <!-- QUESTION 2: FALSE NEGATIVE -->
+
+  <View style="border:1px solid #cccccc; padding:15px; margin-bottom:15px; border-radius:8px;">
+
+    <Header value="2. Is any clearly visible person missing a bounding box?"/>
+
+    <Text name="fn_definition"
+          value="A false negative occurs when a clearly visible person inside the valid region is not detected."/>
+
+    <Text name="fn_example"
+          value="Example: You can clearly see a person walking or standing in the video, but no bounding box appears around them."/>
+
+    <Text name="fn_exception"
+          value="Ignore people outside the valid region. If visibility is insufficient to determine whether a person should be detected, select Uncertain."/>
+
+    <Choices name="false_negative"
+             toName="predicted"
+             choice="single-radio"
+             required="true">
+
+      <Choice value="Yes"/>
+      <Choice value="No"/>
+      <Choice value="Uncertain"/>
+
+    </Choices>
+
+  </View>
+
+
+  <!-- QUESTION 3: LOCALIZATION -->
+
+  <View style="border:1px solid #cccccc; padding:15px; margin-bottom:15px; border-radius:8px;">
+
+    <Header value="3. Are any bounding boxes incorrectly positioned, sized, or rotated?"/>
+
+    <Text name="loc_definition"
+          value="A localization error occurs when a bounding box corresponds to a person but does not properly fit that person."/>
+
+    <Text name="loc_example"
+          value="Examples: The box is shifted away from the person, is excessively large or small, or has an incorrect rotation."/>
+
+    <Text name="loc_exception"
+          value="Ignore minor differences that do not meaningfully affect the representation of the person."/>
+
+    <Choices name="localization_error"
+             toName="predicted"
+             choice="single-radio"
+             required="true">
+
+      <Choice value="Yes"/>
+      <Choice value="No"/>
+      <Choice value="Uncertain"/>
+
+    </Choices>
+
+  </View>
+
+
+  <!-- TRACKING QUALITY -->
+
+  <Header value="Section B: Tracking Quality Assessment" size="2"/>
+
+  <Text name="tracking_instruction"
+        value="For the following questions, follow individual people throughout the video and observe their tracking IDs and bounding boxes."/>
+
+
+  <!-- QUESTION 4: IDENTITY SWITCH -->
+
+  <View style="border:1px solid #cccccc; padding:15px; margin-bottom:15px; border-radius:8px;">
+
+    <Header value="4. Does a person incorrectly receive a different tracking ID?"/>
+
+    <Text name="id_definition"
+          value="An identity switch occurs when the tracking system incorrectly changes a person's identity or transfers an existing identity to another person."/>
+
+    <Text name="id_example_1"
+          value="Correct tracking: ID 5 - ID 5 - ID 5."/>
+
+    <Text name="id_example_2"
+          value="Identity switch: ID 5 - ID 5 - ID 12, although it is still the same person."/>
+
+    <Text name="id_example_3"
+          value="Another identity error occurs when ID 5 incorrectly moves from one person to another."/>
+
+    <Text name="id_exception"
+          value="Do not automatically count a new ID after a person leaves and re-enters the scene as an error."/>
+
+    <Text name="id_uncertainty"
+          value="If the tracking IDs are unreadable or the person's identity cannot be followed confidently, select Uncertain."/>
+
+    <Choices name="identity_switch"
+             toName="predicted"
+             choice="single-radio"
+             required="true">
+
+      <Choice value="Yes"/>
+      <Choice value="No"/>
+      <Choice value="Uncertain"/>
+
+    </Choices>
+
+  </View>
+
+
+  <!-- QUESTION 5: FRAGMENTATION -->
+
+  <View style="border:1px solid #cccccc; padding:15px; margin-bottom:15px; border-radius:8px;">
+
+    <Header value="5. Does a person's tracking box disappear and later return while the person remains visible?"/>
+
+    <Text name="frag_definition"
+          value="Fragmentation occurs when continuous tracking is interrupted even though the person remains visible inside the valid region."/>
+
+    <Text name="frag_example_1"
+          value="Correct tracking: ID 5 - ID 5 - ID 5."/>
+
+    <Text name="frag_example_2"
+          value="Fragmentation: ID 5 - No bounding box - ID 5."/>
+
+    <Text name="frag_example_3"
+          value="Both fragmentation and identity switch may occur: ID 5 - No bounding box - ID 12, for the same continuously visible person."/>
+
+    <Text name="frag_exception"
+          value="Do not count normal entry, exit, or complete disappearance behind an object as fragmentation under this visual assessment guideline."/>
+
+    <Text name="frag_uncertainty"
+          value="If you cannot confidently determine whether tracking was interrupted and resumed, select Uncertain."/>
+
+    <Choices name="fragmentation"
+             toName="predicted"
+             choice="single-radio"
+             required="true">
+
+      <Choice value="Yes"/>
+      <Choice value="No"/>
+      <Choice value="Uncertain"/>
+
+    </Choices>
+
+  </View>
+
+
+  <!-- OVERALL RELIABILITY -->
+
+  <Header value="Section C: Overall Assessment" size="2"/>
+
+
+  <!-- QUESTION 6: RELIABILITY -->
+
+  <View style="border:1px solid #cccccc; padding:15px; margin-bottom:15px; border-radius:8px;">
+
+    <Header value="6. How reliable are the detection and tracking results overall?"/>
+
+    <Text name="reliability_instruction"
+          value="Consider both detection accuracy and tracking consistency throughout the entire video."/>
+
+    <Choices name="reliability"
+             toName="predicted"
+             choice="single-radio"
+             required="true">
+
+      <Choice value="Reliable"
+              hint="No clear detection or tracking errors were observed."/>
+
+      <Choice value="Partially reliable"
+              hint="Most people are tracked correctly, but occasional errors occur."/>
+
+      <Choice value="Unreliable"
+              hint="Frequent or significant detection or tracking errors affect the results."/>
+
+      <Choice value="Uncertain"
+              hint="There is insufficient visual information to make a reliable assessment."/>
+
+    </Choices>
+
+  </View>
+
+
+  <!-- QUESTION 7: CONFIDENCE -->
+
+  <View style="border:1px solid #cccccc; padding:15px; margin-bottom:15px; border-radius:8px;">
+
+    <Header value="7. How confident are you in your assessment?"/>
+
+    <Text name="confidence_instruction"
+          value="Confidence describes how certain you are about your own answers, not how reliable the tracking model is."/>
+
+    <Choices name="confidence"
+             toName="predicted"
+             choice="single-radio"
+             required="true">
+
+      <Choice value="High"
+              hint="I am confident in my assessment."/>
+
+      <Choice value="Medium"
+              hint="I am reasonably confident, but some uncertainty remains."/>
+
+      <Choice value="Low"
+              hint="The video was difficult to interpret and I am unsure about several answers."/>
+
+    </Choices>
+
+  </View>
+
+
+  <!-- QUESTION 8: OPTIONAL COMMENTS -->
+
+  <View style="border:1px solid #cccccc; padding:15px; margin-bottom:15px; border-radius:8px;">
+
+    <Header value="8. Additional observations (optional)"/>
+
+    <Text name="comments_instruction"
+          value="Mention any important errors, affected tracking IDs, unclear situations, or difficulties you experienced during the assessment."/>
+
+    <TextArea name="comments"
+              toName="predicted"
+              rows="4"
+              placeholder="Example: ID 5 changes to ID 12 while following the same person."/>
+
+  </View>
+
+  <Header value="Please review your answers before submitting the assessment."/>
+
+</View>
